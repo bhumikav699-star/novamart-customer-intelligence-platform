@@ -2,11 +2,7 @@
 
 An end-to-end analytics case study built on real Brazilian e-commerce transaction data — covering SQL data modeling, customer segmentation, machine learning, NLP, time-series forecasting, and a self-built Generative AI insight layer.
 
-**Live dashboard preview:**
 
-!![alt text](dashboard-1.png)
-
----
 
 ## The Business Problem
 
